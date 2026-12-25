@@ -9,6 +9,10 @@ HexaLabs is where we keep experiments, drivers and research. The code lives in i
     <td width="50%"><a href="https://github.com/hexakinetica-labs/RDT-book"><img src="docs/cards/rdt-book.jpg" alt="The RDT Book"></a></td>
     <td width="50%" valign="top"><b><a href="https://github.com/hexakinetica-labs/RDT-book">The RDT Book</a></b><br>How to build the controller of an industrial robot, in 163 pages: from the button on the screen to the servo motor.<br><br><a href="https://github.com/hexakinetica-labs/RDT-book/blob/main/RDT-book.pdf">Read the PDF</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25635293">DOI</a></td>
   </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/hexakinetica-labs/agent-ready-robot-controller"><img src="docs/cards/agent-paper.jpg" alt="An Agent-Ready Industrial Robot Controller"></a></td>
+    <td width="50%" valign="top"><b><a href="https://github.com/hexakinetica-labs/agent-ready-robot-controller">An Agent-Ready Industrial Robot Controller</a></b><br>AI agents program the robot on the operator's screen: the paper, an open benchmark of 16 tasks and the records of the runs.<br><br><a href="https://github.com/hexakinetica-labs/agent-ready-robot-controller/blob/main/agent-ready-robot-controller.pdf">Read the PDF</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25635467">DOI</a> &nbsp;·&nbsp; <a href="https://github.com/hexakinetica-labs/agent-ready-robot-controller/tree/main/benchmark">Benchmark</a></td>
+  </tr>
 </table>
 
 <table>
